@@ -18,7 +18,7 @@ jobs:
       - name: Extract ZIP
         run: |
           mkdir source
-          unzip -q *.zip -d source
+          unzip -q Sinister-2.0-update.zip -d source
           PROJECT_DIR=$(find source -name settings.gradle -printf '%h\n' | head -n 1)
           echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
 
